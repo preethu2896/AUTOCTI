@@ -29,7 +29,7 @@ Unlike traditional antivirus systems that rely on static signatures, AutoCTI use
 ![Login Page](assets/images/login.jpg)
 
 ### 📊 Dashboard
-![Dashboard](assets/images/homepage.jpg)
+![Dashboard](assets/images/homepage.png)
 
 ---
 
