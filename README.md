@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ AutoCTI 
+# 🛡️ AutoCTI
 **Automated Cyber Threat Detection using AutoML**
 
 > A real-time cybersecurity system that detects and blocks threats from platforms like WhatsApp, Gmail, and browsers using AutoML and a Chrome Extension.
